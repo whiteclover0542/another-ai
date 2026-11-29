@@ -4213,5 +4213,49 @@
         "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
       }
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "count": 48,
+    "unit": "건",
+    "timezone": "Asia/Seoul",
+    "sourceApiUrl": "https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2026-11-28T15%3A00%3A00.000Z&pubEndDate=2026-11-29T04%3A06%3A23.007Z&resultsPerPage=1",
+    "queriedAtUtc": "2026-11-29T04:06:23.007Z",
+    "severity": {
+      "critical": 4,
+      "high": 19,
+      "medium": 21,
+      "low": 3,
+      "unrated": 1
+    },
+    "highlights": [
+      {
+        "id": "CVE-2026-138082",
+        "severity": "CRITICAL",
+        "summaryEn": "A vulnerability has been found in Tenda AC10U 15.03.06.48_multi_TDE01. This vulnerability affects the function ate_ifconfig_set of the file…",
+        "summaryKo": null,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138082",
+        "cvssScore": 10,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-138090",
+        "severity": "CRITICAL",
+        "summaryEn": "A vulnerability was determined in Tenda AC10U 15.03.06.48. Affected by this issue is the function ate_ifconfig_set of the file /bin/httpd of…",
+        "summaryKo": null,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138090",
+        "cvssScore": 10,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-138091",
+        "severity": "CRITICAL",
+        "summaryEn": "A vulnerability was identified in Tenda AC10U 15.03.06.48. This affects the function TendaTelnet of the file /goform/telnet of the component…",
+        "summaryKo": null,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138091",
+        "cvssScore": 10,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+      }
+    ]
   }
 ]
