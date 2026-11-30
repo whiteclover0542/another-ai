@@ -4257,5 +4257,49 @@
         "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "count": 269,
+    "unit": "건",
+    "timezone": "Asia/Seoul",
+    "sourceApiUrl": "https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2026-11-29T15%3A00%3A00.000Z&pubEndDate=2026-11-30T04%3A40%3A22.691Z&resultsPerPage=1",
+    "queriedAtUtc": "2026-11-30T04:40:22.691Z",
+    "severity": {
+      "critical": 19,
+      "high": 13,
+      "medium": 26,
+      "low": 3,
+      "unrated": 208
+    },
+    "highlights": [
+      {
+        "id": "CVE-2026-138278",
+        "severity": "CRITICAL",
+        "summaryEn": "A flaw has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. This impacts the function hexString2bin of the file liblubus.so of the compo…",
+        "summaryKo": "D-Link DIR-X1860Z 1.0.7.260821.161908에서 결함이 발견되었습니다. 이 취약성은 구성 요소의 liblubus.so 파일의 hexString2bin 함수에 영향을 미칩니다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138278",
+        "cvssScore": 10,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-138279",
+        "severity": "CRITICAL",
+        "summaryEn": "A vulnerability has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. Affected is an unknown function of the file /www/cgi-bin/telnet. Th…",
+        "summaryKo": "D-Link DIR-X1860Z 1.0.7.260821.161908에서 취약점이 발견되었습니다. /www/cgi-bin/telnet 파일의 알 수 없는 함수가 영향을 받습니다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138279",
+        "cvssScore": 10,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-138280",
+        "severity": "CRITICAL",
+        "summaryEn": "A vulnerability was found in Tenda FH1201 1.2.0.19(946). Affected by this vulnerability is the function authSecurityHandler of the file /log…",
+        "summaryKo": "Tenda FH1201 1.2.0.19(946)에서 취약점이 발견되었습니다. 이 취약점의 영향을 받는 부분은 /log 파일의 authSecurityHandler 함수입니다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138280",
+        "cvssScore": 10,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+      }
+    ]
   }
 ]
