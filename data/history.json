@@ -4345,5 +4345,49 @@
         "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H"
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "count": 320,
+    "unit": "건",
+    "timezone": "Asia/Seoul",
+    "sourceApiUrl": "https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2026-12-02T15%3A00%3A00.000Z&pubEndDate=2026-12-02T18%3A43%3A18.280Z&resultsPerPage=1",
+    "queriedAtUtc": "2026-12-02T18:43:18.280Z",
+    "severity": {
+      "critical": 4,
+      "high": 45,
+      "medium": 141,
+      "low": 22,
+      "unrated": 108
+    },
+    "highlights": [
+      {
+        "id": "CVE-2026-137330",
+        "severity": "CRITICAL",
+        "summaryEn": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode at…",
+        "summaryKo": "6.2.2 패치 레벨 1, 6.2.3 패치 레벨 1 및 6.2.4 패치 레벨 1 이전의 vBulletin에는 다음 위치의 BBCode에 PHP 객체 주입 취약점이 있습니다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
+        "cvssScore": 9.8,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-142487",
+        "severity": "CRITICAL",
+        "summaryEn": "Joinly 0.3.2 before 0.5.4 contains an unsafe reflection vulnerability in the MCP server that allows unauthenticated network clients to execu…",
+        "summaryKo": "0.5.4 이전 버전의 Joinly 0.3.2에는 인증되지 않은 네트워크 클라이언트가 실행할 수 있도록 하는 MCP 서버의 안전하지 않은 리플렉션 취약점이 포함되어 있다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142487",
+        "cvssScore": 9.8,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-142488",
+        "severity": "CRITICAL",
+        "summaryEn": "Weborf before 1.8 contains a missing authentication and path traversal vulnerability in the WebDAV copy_move() function that allows unauthen…",
+        "summaryKo": "1.8 이전 버전의 Weborf에는 WebDAV copy_move() 함수에 인증 누락 및 경로 탐색 취약점이 있어 인증되지 않은 사용자가…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142488",
+        "cvssScore": 9.1,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H"
+      }
+    ]
   }
 ]
