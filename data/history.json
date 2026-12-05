@@ -4433,5 +4433,49 @@
         "cvssVector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "count": 523,
+    "unit": "건",
+    "timezone": "Asia/Seoul",
+    "sourceApiUrl": "https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2026-12-04T15%3A00%3A00.000Z&pubEndDate=2026-12-05T04%3A50%3A58.382Z&resultsPerPage=1",
+    "queriedAtUtc": "2026-12-05T04:50:58.382Z",
+    "severity": {
+      "critical": 5,
+      "high": 38,
+      "medium": 78,
+      "low": 8,
+      "unrated": 394
+    },
+    "highlights": [
+      {
+        "id": "CVE-2026-145040",
+        "severity": "CRITICAL",
+        "summaryEn": "WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows unauthenticated attackers to infer database contents by s…",
+        "summaryKo": "2020년 9월 29일 이전의 WWBN AVideo에는 인증되지 않은 공격자가 다음을 통해 데이터베이스 내용을 추론할 수 있는 블라인드 SQL 주입 취약점이 포함되어 있다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145040",
+        "cvssScore": 9.8,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-145051",
+        "severity": "CRITICAL",
+        "summaryEn": "WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress plugin that allows unauthenticated attackers…",
+        "summaryKo": "2020년 9월 29일 이전의 WWBN AVideo에는 LoginWordPress 플러그인에 인증 우회 취약점이 있어 인증되지 않은 공격자가…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145051",
+        "cvssScore": 9.8,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-145055",
+        "severity": "CRITICAL",
+        "summaryEn": "PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0, and praisonai-bot, praisonai-browser, praisonai-code,…",
+        "summaryKo": "4.8.0 이전의 PraisonAI pip praisonai, 1.8.0 이전의 praisonaiagents 및 npm praisonai, 그리고 praisonai-bot, praisonai-browser, praisonai-code,…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145055",
+        "cvssScore": 9.8,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ]
   }
 ]
