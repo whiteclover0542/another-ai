@@ -4477,5 +4477,49 @@
         "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "count": 140,
+    "unit": "건",
+    "timezone": "Asia/Seoul",
+    "sourceApiUrl": "https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2026-12-05T15%3A00%3A00.000Z&pubEndDate=2026-12-06T04%3A26%3A44.026Z&resultsPerPage=1",
+    "queriedAtUtc": "2026-12-06T04:26:44.026Z",
+    "severity": {
+      "critical": 10,
+      "high": 31,
+      "medium": 76,
+      "low": 5,
+      "unrated": 18
+    },
+    "highlights": [
+      {
+        "id": "CVE-2026-144937",
+        "severity": "CRITICAL",
+        "summaryEn": "A vulnerability has been found in Tenda AC5 03.03.14.11. Affected is the function app_set_ucloud_info_manage_en of the component ucloud. Suc…",
+        "summaryKo": "Tenda AC5 03.03.14.11에서 취약점이 발견되었습니다. ucloud 구성 요소의 app_set_ucloud_info_manage_en 함수가 영향을 받습니다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937",
+        "cvssScore": 9.9,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-144988",
+        "severity": "CRITICAL",
+        "summaryEn": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. T…",
+        "summaryKo": "TOTOLINK CA1200-PoE 5.9c.3994_B20190326에서 취약점이 발견되었습니다. 이는 /bin/lighttpd. T 파일의 Form_Login 함수에 영향을 미칩니다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144988",
+        "cvssScore": 10,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-144990",
+        "severity": "CRITICAL",
+        "summaryEn": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modu…",
+        "summaryKo": "TOTOLINK CA1200-PoE 5.9c.3994_B20190326에서 취약점이 발견되었습니다. 이는 lib/cste_modu 라이브러리의 NTPSyncWithHost 함수에 영향을 미칩니다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990",
+        "cvssScore": 10,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+      }
+    ]
   }
 ]
