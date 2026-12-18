@@ -4961,5 +4961,49 @@
         "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "count": 889,
+    "unit": "건",
+    "timezone": "Asia/Seoul",
+    "sourceApiUrl": "https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2026-12-17T15%3A00%3A00.000Z&pubEndDate=2026-12-18T02%3A52%3A32.120Z&resultsPerPage=1",
+    "queriedAtUtc": "2026-12-18T02:52:32.120Z",
+    "severity": {
+      "critical": 12,
+      "high": 60,
+      "medium": 80,
+      "low": 7,
+      "unrated": 730
+    },
+    "highlights": [
+      {
+        "id": "CVE-2026-154719",
+        "severity": "CRITICAL",
+        "summaryEn": "@remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the sql tagged-template helper that treats any object with text…",
+        "summaryKo": "1.1.0 이전 버전의 @remix-run/data-table은 텍스트가 있는 모든 객체를 처리하는 sql 태그 템플릿 헬퍼에 SQL 주입 취약점이 있습니다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154719",
+        "cvssScore": 9.8,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-154822",
+        "severity": "CRITICAL",
+        "summaryEn": "MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated at…",
+        "summaryKo": "4.3.6 이전 버전의 MintHCM은 AuthController::resetForgetPassword()에 취약한 비밀번호 복구 취약점이 있어 인증되지 않은 사용자가…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154822",
+        "cvssScore": 9.8,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-154827",
+        "severity": "CRITICAL",
+        "summaryEn": "Monoscope before 0.6.32 contains an SQL injection vulnerability in the unauthenticated GET /chart_data_shot endpoint that allows remote atta…",
+        "summaryKo": "0.6.32 이전 버전의 Monoscope에는 인증되지 않은 GET /chart_data_shot 엔드포인트에 SQL 주입 취약점이 있어 원격 공격이 가능하다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154827",
+        "cvssScore": 9.8,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ]
   }
 ]
