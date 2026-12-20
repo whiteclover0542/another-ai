@@ -5049,5 +5049,21 @@
         "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
       }
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "count": 0,
+    "unit": "건",
+    "timezone": "Asia/Seoul",
+    "sourceApiUrl": "https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2026-12-19T15%3A00%3A00.000Z&pubEndDate=2026-12-20T02%3A31%3A02.792Z&resultsPerPage=1",
+    "queriedAtUtc": "2026-12-20T02:31:02.792Z",
+    "severity": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "unrated": 0
+    },
+    "highlights": []
   }
 ]
