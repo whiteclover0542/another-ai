@@ -5065,5 +5065,49 @@
       "unrated": 0
     },
     "highlights": []
+  },
+  {
+    "date": "2026-12-21",
+    "count": 518,
+    "unit": "건",
+    "timezone": "Asia/Seoul",
+    "sourceApiUrl": "https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2026-12-20T15%3A00%3A00.000Z&pubEndDate=2026-12-21T02%3A49%3A16.537Z&resultsPerPage=1",
+    "queriedAtUtc": "2026-12-21T02:49:16.537Z",
+    "severity": {
+      "critical": 25,
+      "high": 65,
+      "medium": 145,
+      "low": 23,
+      "unrated": 260
+    },
+    "highlights": [
+      {
+        "id": "CVE-2026-108370",
+        "severity": "CRITICAL",
+        "summaryEn": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote unauthenticated attacker to execute arbitrary code on the system…",
+        "summaryKo": "IBM TRIRIGA Application Platform 5.0.0 ~ 5.0.10은 인증되지 않은 원격 공격자가 시스템에서 임의 코드를 실행할 수 있도록 할 수 있습니다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108370",
+        "cvssScore": 9.8,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-127465",
+        "severity": "CRITICAL",
+        "summaryEn": "Vulnerability in the OpenGrok product of Oracle Open Source Projects.   The supported version that is affected is 1.15.0. Easily exploitable…",
+        "summaryKo": "Oracle Open Source Projects의 OpenGrok 제품에 취약점이 있습니다.   영향을 받는 지원 버전은 1.15.0입니다. 쉽게 공격 가능합니다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127465",
+        "cvssScore": 9.8,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-155966",
+        "severity": "CRITICAL",
+        "summaryEn": "A security vulnerability has been detected in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function set_ap_map_config of the…",
+        "summaryKo": "DrayTek Vigor2960 1.5.1.6 이하 버전에서 보안 취약점이 발견되었습니다. 영향을 받는 요소는 다음의 set_ap_map_config 함수입니다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155966",
+        "cvssScore": 9.1,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H"
+      }
+    ]
   }
 ]
