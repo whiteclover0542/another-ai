@@ -5153,5 +5153,49 @@
         "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H"
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "count": 536,
+    "unit": "건",
+    "timezone": "Asia/Seoul",
+    "sourceApiUrl": "https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2026-12-22T15%3A00%3A00.000Z&pubEndDate=2026-12-23T03%3A45%3A58.069Z&resultsPerPage=1",
+    "queriedAtUtc": "2026-12-23T03:45:58.069Z",
+    "severity": {
+      "critical": 21,
+      "high": 71,
+      "medium": 132,
+      "low": 12,
+      "unrated": 300
+    },
+    "highlights": [
+      {
+        "id": "CVE-2026-156901",
+        "severity": "CRITICAL",
+        "summaryEn": "A weakness has been identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600B…",
+        "summaryKo": null,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156901",
+        "cvssScore": 10,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-157866",
+        "severity": "CRITICAL",
+        "summaryEn": "LibVNCServer through 0.9.15 contains a heap-based buffer overflow in the Tight encoder that allows connected VNC clients to read and write p…",
+        "summaryKo": null,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157866",
+        "cvssScore": 9.8,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-156546",
+        "severity": "CRITICAL",
+        "summaryEn": "A flaw was found in the OpenStack meta-operator. The operator reconciles its namespaced OpenStack custom resource from any namespace on the…",
+        "summaryKo": null,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156546",
+        "cvssScore": 9.9,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+      }
+    ]
   }
 ]
