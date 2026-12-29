@@ -5417,5 +5417,49 @@
         "cvssVector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "count": 387,
+    "unit": "건",
+    "timezone": "Asia/Seoul",
+    "sourceApiUrl": "https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2026-12-28T15%3A00%3A00.000Z&pubEndDate=2026-12-29T05%3A02%3A36.729Z&resultsPerPage=1",
+    "queriedAtUtc": "2026-12-29T05:02:36.729Z",
+    "severity": {
+      "critical": 5,
+      "high": 19,
+      "medium": 30,
+      "low": 1,
+      "unrated": 332
+    },
+    "highlights": [
+      {
+        "id": "CVE-2026-160954",
+        "severity": "CRITICAL",
+        "summaryEn": "SOGo 2.0.0 before 5.12.13 contains an sql injection vulnerability in recordForEntryWithID: in GCSSessionsFolder.m that allows unauthenticate…",
+        "summaryKo": "SOGo 2.0.0~5.12.13 이전 버전에는 GCSSessionsFolder.m의 recordForEntryWithID:에 SQL 주입 취약점이 있어 인증되지 않은 사용자가…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160954",
+        "cvssScore": 9.8,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-160960",
+        "severity": "CRITICAL",
+        "summaryEn": "TranslateBooksWithLLMs before 1.8.2 contains a path traversal vulnerability in CheckpointManager.delete_checkpoint() that allows remote atta…",
+        "summaryKo": "1.8.2 이전 버전의 TranslateBooksWithLLMs에는 CheckpointManager.delete_checkpoint()에 경로 탐색 취약점이 있어 원격 공격이 가능합니다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160960",
+        "cvssScore": 9.1,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-160777",
+        "severity": "CRITICAL",
+        "summaryEn": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint,…",
+        "summaryKo": "2.250.115 이전의 HaloPSA 및 2.264.9 이전의 베타 빌드에는 /api/Tickets 엔드포인트에 인증 우회 취약점이 있습니다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+        "cvssScore": 9.8,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ]
   }
 ]
