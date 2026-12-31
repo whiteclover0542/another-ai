@@ -5505,5 +5505,49 @@
         "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "count": 265,
+    "unit": "건",
+    "timezone": "Asia/Seoul",
+    "sourceApiUrl": "https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2026-12-30T15%3A00%3A00.000Z&pubEndDate=2026-12-31T03%3A58%3A37.694Z&resultsPerPage=1",
+    "queriedAtUtc": "2026-12-31T03:58:37.694Z",
+    "severity": {
+      "critical": 12,
+      "high": 52,
+      "medium": 100,
+      "low": 11,
+      "unrated": 90
+    },
+    "highlights": [
+      {
+        "id": "CVE-2026-162178",
+        "severity": "CRITICAL",
+        "summaryEn": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function getVpnAccountCfg of the file /www/cgi-bin/cst…",
+        "summaryKo": "TOTOLINK A3700R 9.1.2u.6322_20220609에서 결함이 발견되었습니다. 이 문제는 /www/cgi-bin/cst 파일의 getVpnAccountCfg 함수에 영향을 미칩니다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162178",
+        "cvssScore": 9.9,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-162566",
+        "severity": "CRITICAL",
+        "summaryEn": "openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability in login_ldap.php that accepts the default LDAP_Debug_Password e…",
+        "summaryKo": "26.02 이전의 openDCIM 20.01은 login_ldap.php에 기본 LDAP_Debug_Password를 허용하는 인증 우회 취약점이 있다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162566",
+        "cvssScore": 9.8,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      {
+        "id": "CVE-2026-162574",
+        "severity": "CRITICAL",
+        "summaryEn": "Craftplan before 0.6.2 contains an incorrect privilege assignment vulnerability that allows unauthenticated attackers to create administrato…",
+        "summaryKo": "0.6.2 이전 버전의 Craftplan에는 인증되지 않은 공격자가 관리자를 생성할 수 있도록 하는 잘못된 권한 할당 취약점이 있다.…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162574",
+        "cvssScore": 9.8,
+        "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ]
   }
 ]
